@@ -1,25 +1,25 @@
 class ReciteLsp < Formula
   desc "Language server for Recite source files."
   homepage "https://recite.plethu.co.uk"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/plethu/recite/releases/download/v0.2.0/recite-lsp-aarch64-apple-darwin.tar.xz"
-      sha256 "e426ee85dcb6e17420b4af801d4cbc2a0192bc87b6db24b957d3fb376547f38b"
+      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-lsp-aarch64-apple-darwin.tar.xz"
+      sha256 "33424ecefd97d613e4012c5ed001cfa88ac3dd08cd1ea0fc7da45fa059d7d593"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/plethu/recite/releases/download/v0.2.0/recite-lsp-x86_64-apple-darwin.tar.xz"
-      sha256 "bed08af75dbfc2858f7d937944df8654f5792c652a565b0fd7c40ced7f74d2cb"
+      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-lsp-x86_64-apple-darwin.tar.xz"
+      sha256 "49789627ddd49cc6f72f917b1401dc110f97a004f04680fc7fb0fca1503fc49c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/plethu/recite/releases/download/v0.2.0/recite-lsp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2d70dc12eb312b55f0ae90be18e7e9cf456ad908e01e099df3cb23cfd121a274"
+      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-lsp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7d476701bd011708571786396a30eeb640c94b68f43b28eac4dfd5d442070468"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/plethu/recite/releases/download/v0.2.0/recite-lsp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "529e59034530d0879c720c60dfdc12efb6a4c9b1b4dec6d477db8e4ade6daa28"
+      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-lsp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e8da1181f8e2b91272d5186abf852e7561dcf86f7c9e46fe95059d51db954058"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
