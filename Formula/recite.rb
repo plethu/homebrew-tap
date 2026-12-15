@@ -1,25 +1,25 @@
 class Recite < Formula
   desc "Command-line interface for Recite projects."
   homepage "https://recite.plethu.co.uk"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-aarch64-apple-darwin.tar.xz"
-      sha256 "2f3d3402dd33cbd9779b6301479aa2f8b8ad69bced21414986c84b654256df8a"
+      url "https://github.com/plethu/recite/releases/download/v0.3.1/recite-aarch64-apple-darwin.tar.xz"
+      sha256 "35987e9cb4d8b16851ea446149608e48aafe50a64431a1989728e25cf2f061ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-x86_64-apple-darwin.tar.xz"
-      sha256 "94998a17c63950c9b73395b73f03e01b10342ceeb8da025e409ed9e77e12bda3"
+      url "https://github.com/plethu/recite/releases/download/v0.3.1/recite-x86_64-apple-darwin.tar.xz"
+      sha256 "7f619fc5df4ff3c740354382b0e8e81b293c275c99f96c7c521bc0f7d9c3cdfc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1438dec30c697cf80161b43ab3eb96c22216a06e266379f780c5955547c6c87e"
+      url "https://github.com/plethu/recite/releases/download/v0.3.1/recite-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e5429ed1661d3cde30b47a2ac710e53ea16810e2b698a2cb4a91470fd59b6d12"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/plethu/recite/releases/download/v0.3.0/recite-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "451439abc032760b662d140ddb24d58a55cd35dd1829419c1f74f30e948ec691"
+      url "https://github.com/plethu/recite/releases/download/v0.3.1/recite-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5675633378f2fe9d1b52a6d7682da1a0678307425a4d5e4ed33315aef433fe26"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
